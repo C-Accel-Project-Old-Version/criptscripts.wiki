@@ -13,6 +13,8 @@ The following is a quick list of software that needs to be installed on your com
     * CRIPT Scripts is built on Ruby language
     * [**short** video resource on Ruby](https://youtu.be/UYm0kfnRTJk)
     * [**long** video resource on Ruby](https://youtu.be/pPy0GQJLZUM)
+1. Please install [vscode](https://code.visualstudio.com/download)
+    * any [IDE](https://www.codecademy.com/article/what-is-an-ide) or [text editor](https://en.wikipedia.org/wiki/List_of_text_editors) of your choice should work, but [vscode](https://code.visualstudio.com/) is recommended
 
 ---
 
