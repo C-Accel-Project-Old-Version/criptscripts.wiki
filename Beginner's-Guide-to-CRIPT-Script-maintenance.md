@@ -16,12 +16,7 @@ The following is a quick list of software that needs to be installed on your com
 
 ### Clone the CRIPT Scripts Repository
 Using the GitHub client please clone the CRIPT Scripts repository
-1. `file` > `clone repository`
-1. a new window should open up
-1. select the tab labeled `URL` within the new opened window
-    * The URL for CRIPT Scripts repository is `https://github.com/C-Accel-CRIPT/criptscripts.git`
-        * The CRIPT Scripts URL can also be found by:
-            1. navigating to the [CRIPT Scripts Repository](https://github.com/C-Accel-CRIPT/criptscripts)
+> [GitHub client tutorial on how to clone a repository onto local computer](https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop/adding-and-cloning-repositories/cloning-a-repository-from-github-to-github-desktop)
 
 
 ## Jekyll
