@@ -11,13 +11,24 @@ The following is a quick list of software that needs to be installed on your com
 1. [install ruby programming language](https://www.ruby-lang.org/en/downloads/)
     * this will install the ruby programming language, and [ruby gems](https://rubygems.org/), ruby's package manager
     * CRIPT Scripts is built on Ruby language
-    * [short video resource on Ruby](https://youtu.be/UYm0kfnRTJk)
-    * [long video resource on Ruby](https://youtu.be/pPy0GQJLZUM)
+    * [**short** video resource on Ruby](https://youtu.be/UYm0kfnRTJk)
+    * [**long** video resource on Ruby](https://youtu.be/pPy0GQJLZUM)
+
+---
 
 ### Clone the CRIPT Scripts Repository
 Using the GitHub client please clone the CRIPT Scripts repository
 > [GitHub client tutorial on how to clone a repository onto local computer](https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop/adding-and-cloning-repositories/cloning-a-repository-from-github-to-github-desktop)
 
 
+---
+
 ## Jekyll
 CRIPT Scripts uses a popular ruby package called [Jekyll](https://jekyllrb.com/docs/)
+1. open a terminal in the directory where you have CRIPT Scripts repository
+
+![CRIPT Scripts terminal](https://user-images.githubusercontent.com/26590757/231303460-20fd79b9-2425-4b2d-a92f-5a414b58aa1d.png)
+
+1. run `gem install jekyll bundler`
+    * this is to installs both [Jekyll](https://jekyllrb.com/) and [Bundler](https://bundler.io/)
+    > Note: CRIPT Scripts uses [just the docs](https://just-the-docs.github.io/just-the-docs/) Jekyll theme
