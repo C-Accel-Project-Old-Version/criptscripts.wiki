@@ -6,11 +6,11 @@ The following is a quick list of software that needs to be installed on your com
     * [git](https://git-scm.com/) is needed to interact with GitHub.
     * [video resource on git](https://youtu.be/SWYqp7iY_Tc)
 1. [install GitHub desktop client](https://desktop.github.com/)
-    * This is a simple git client with a user interface that makes working with GitHub and Git easier
+    * > This is a simple git client with a user interface that makes working with GitHub and Git easier
         * Other alternatives include [GitKraken](https://www.gitkraken.com/)
 1. [install ruby programming language](https://www.ruby-lang.org/en/downloads/)
     * this will install the ruby programming language, and [ruby gems](https://rubygems.org/), ruby's package manager
-    * CRIPT Scripts is built on Ruby language
+    * > CRIPT Scripts is built on Ruby language
     * [**short** video resource on Ruby](https://youtu.be/UYm0kfnRTJk)
     * [**long** video resource on Ruby](https://youtu.be/pPy0GQJLZUM)
 1. Please install [vscode](https://code.visualstudio.com/download) text editor
@@ -42,9 +42,14 @@ CRIPT Scripts uses a popular ruby package called [Jekyll](https://jekyllrb.com/d
 > Note: CRIPT Scripts uses [just the docs](https://just-the-docs.github.io/just-the-docs/) Jekyll theme
 1. to run the Jekyll website locally please run `bundle exec jekyll serve` within the terminal
 1. if you open your browser and paste in `http://127.0.0.1:4000/` in the URL bar at the top, you should see CRIPT Scripts loaded locally on your computer
+    * The URL will also be shown within the terminal as well
 > This is great way to preview your changes on your computer before uploading it to the website
+
 ---
+
 ## Updating CRIPT Scripts
+
+### Basics
 The language that CRIPT Scripts files are written is [Markdow](https://www.markdownguide.org/getting-started/) although [HTML](https://developer.mozilla.org/en-US/docs/Web/HTML) can be added to where necessary
 
 within the root directory there is an `index.md` this is the file that will be displayed upon landing on [CRIPT Scripts website](https://criptscripts.org/)
@@ -61,6 +66,15 @@ has_children: true
     > Note: I have never needed to change the layout and keeping it as default works fine
 * `title` The title section is the title that will appear on the website
 * `has_children` This says whether there will be pages under this tab or if this is a single page
+
+### Adding Sections
+> More documentation to come📄
+
+## Adding Pages
+> More documentation to come📄
+
+
+---
 
 ## How to Publish Your Changes
 After you are satisfied with your changes you can push to a new branch.
