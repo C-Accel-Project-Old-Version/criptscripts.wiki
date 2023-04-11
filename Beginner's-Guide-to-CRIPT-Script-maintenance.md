@@ -67,10 +67,10 @@ has_children: true
 * `title` The title section is the title that will appear on the website
 * `has_children` This says whether there will be pages under this tab or if this is a single page
 
-### Adding Sections
+### Adding CRIPT Sections
 > More documentation to come📄
 
-## Adding Pages
+### Adding CRIPT Pages to Sections
 > More documentation to come📄
 
 
