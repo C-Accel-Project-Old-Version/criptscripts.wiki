@@ -1,0 +1,20 @@
+# Documentation
+
+## Required Installation
+The following is a quick list of software that needs to be installed on your computer. There will be more details in further sections.
+1. [install git](https://git-scm.com/downloads)
+    * [git](https://git-scm.com/) is needed to interact with GitHub.
+    * [video resource on git](https://youtu.be/SWYqp7iY_Tc)
+1. [install ruby programming language](https://www.ruby-lang.org/en/downloads/)
+    * this will install the ruby programming language, and [ruby gems](https://rubygems.org/), ruby's package manager
+    * CRIPT Scripts is built on Ruby language
+    * [short video resource on Ruby](https://youtu.be/UYm0kfnRTJk)
+    * [long video resource on Ruby](https://youtu.be/pPy0GQJLZUM)
+
+### Optional Installation
+1. [GitHub desktop client](https://desktop.github.com/)
+    * This is a simple git client with a user interface that makes working with GitHub and Git easier
+        * Other alternatives include [GitKraken](https://www.gitkraken.com/)
+
+---
+
