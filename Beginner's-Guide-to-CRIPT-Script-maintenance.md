@@ -14,6 +14,15 @@ The following is a quick list of software that needs to be installed on your com
     * [short video resource on Ruby](https://youtu.be/UYm0kfnRTJk)
     * [long video resource on Ruby](https://youtu.be/pPy0GQJLZUM)
 
+### Clone the CRIPT Scripts Repository
+Using the GitHub client please clone the CRIPT Scripts repository
+1. `file` > `clone repository`
+1. a new window should open up
+1. select the tab labeled `URL` within the new opened window
+    * The URL for CRIPT Scripts repository is `https://github.com/C-Accel-CRIPT/criptscripts.git`
+        * The CRIPT Scripts URL can also be found by:
+            1. navigating to the [CRIPT Scripts Repository](https://github.com/C-Accel-CRIPT/criptscripts)
 
----
 
+## Jekyll
+CRIPT Scripts uses a popular ruby package called [Jekyll](https://jekyllrb.com/docs/)
