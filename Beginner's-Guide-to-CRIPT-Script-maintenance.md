@@ -65,4 +65,4 @@ has_children: true
 ## How to Publish Your Changes
 After you are satisfied with your changes you can push to a new branch.
 
-Merging your branch to [Master branch](https://github.com/C-Accel-CRIPT/criptscripts) or pushing to it directly will trigger a GitHub workflow that will build the CRIPT Scripts website and deploy it to [CRIPT Scripts](https://criptscripts.org/)
+Merging your branch to [Master branch](https://github.com/C-Accel-CRIPT/criptscripts) or pushing to it directly will trigger a [GitHub workflow](https://github.com/C-Accel-CRIPT/criptscripts/actions) that will build the CRIPT Scripts website and deploy it to [CRIPT Scripts](https://criptscripts.org/)
