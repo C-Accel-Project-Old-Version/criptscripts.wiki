@@ -54,3 +54,8 @@ has_children: true
     > Note: I have never needed to change the layout and keeping it as default works fine
 * `title` The title section is the title that will appear on the website
 * `has_children` This says whether there will be pages under this tab or if this is a single page
+
+## How to Publish Your Changes
+After you are satisfied with your changes you can push to a new branch.
+
+Merging your branch to [Master branch](https://github.com/C-Accel-CRIPT/criptscripts) or pushing to it directly will trigger a GitHub workflow that will build the CRIPT Scripts website and deploy it to [CRIPT Scripts](https://criptscripts.org/)
