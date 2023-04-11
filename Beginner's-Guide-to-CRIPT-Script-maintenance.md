@@ -29,6 +29,9 @@ CRIPT Scripts uses a popular ruby package called [Jekyll](https://jekyllrb.com/d
 
 ![CRIPT Scripts terminal](https://user-images.githubusercontent.com/26590757/231303460-20fd79b9-2425-4b2d-a92f-5a414b58aa1d.png)
 
-1. run `gem install jekyll bundler`
+1. run `gem install Jekyll bundler`
     * this is to installs both [Jekyll](https://jekyllrb.com/) and [Bundler](https://bundler.io/)
-    > Note: CRIPT Scripts uses [just the docs](https://just-the-docs.github.io/just-the-docs/) Jekyll theme
+> Note: CRIPT Scripts uses [just the docs](https://just-the-docs.github.io/just-the-docs/) Jekyll theme
+1. to run the Jekyll website locally please run `bundle exec jekyll serve` within the terminal
+
+---
