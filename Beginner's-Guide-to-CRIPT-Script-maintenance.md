@@ -33,5 +33,9 @@ CRIPT Scripts uses a popular ruby package called [Jekyll](https://jekyllrb.com/d
     * this is to installs both [Jekyll](https://jekyllrb.com/) and [Bundler](https://bundler.io/)
 > Note: CRIPT Scripts uses [just the docs](https://just-the-docs.github.io/just-the-docs/) Jekyll theme
 1. to run the Jekyll website locally please run `bundle exec jekyll serve` within the terminal
-
+1. if you open your browser and paste in `http://127.0.0.1:4000/` in the URL bar at the top, you should see CRIPT Scripts loaded locally on your computer
+> This is great way to preview your changes on your computer before uploading it to the website
 ---
+## Updating CRIPT Scripts
+The language that CRIPT Scripts files are written is [Markdow](https://www.markdownguide.org/getting-started/) although [HTML](https://developer.mozilla.org/en-US/docs/Web/HTML) can be added to where necessary
+
