@@ -13,7 +13,7 @@ The following is a quick list of software that needs to be installed on your com
     * CRIPT Scripts is built on Ruby language
     * [**short** video resource on Ruby](https://youtu.be/UYm0kfnRTJk)
     * [**long** video resource on Ruby](https://youtu.be/pPy0GQJLZUM)
-1. Please install [vscode](https://code.visualstudio.com/download)
+1. Please install [vscode](https://code.visualstudio.com/download) text editor
     * any [IDE](https://www.codecademy.com/article/what-is-an-ide) or [text editor](https://en.wikipedia.org/wiki/List_of_text_editors) of your choice should work, but [vscode](https://code.visualstudio.com/) is recommended
 
 ---
@@ -21,7 +21,6 @@ The following is a quick list of software that needs to be installed on your com
 ### Clone the CRIPT Scripts Repository
 Using the GitHub client please clone the CRIPT Scripts repository
 > [GitHub client tutorial on how to clone a repository onto local computer](https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop/adding-and-cloning-repositories/cloning-a-repository-from-github-to-github-desktop)
-
 
 ---
 
@@ -41,3 +40,17 @@ CRIPT Scripts uses a popular ruby package called [Jekyll](https://jekyllrb.com/d
 ## Updating CRIPT Scripts
 The language that CRIPT Scripts files are written is [Markdow](https://www.markdownguide.org/getting-started/) although [HTML](https://developer.mozilla.org/en-US/docs/Web/HTML) can be added to where necessary
 
+within the root directory there is an `index.md` this is the file that will be displayed upon landing on [CRIPT Scripts website](https://criptscripts.org/)
+
+### Layout
+```md
+---
+layout: default
+title: Scripts
+has_children: true
+---
+```
+* `layout` The above code says that the layout of each page will be default
+    > Note: I have never needed to change the layout and keeping it as default works fine
+* `title` The title section is the title that will appear on the website
+* `has_children` This says whether there will be pages under this tab or if this is a single page
