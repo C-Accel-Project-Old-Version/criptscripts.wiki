@@ -30,6 +30,12 @@ CRIPT Scripts uses a popular ruby package called [Jekyll](https://jekyllrb.com/d
 
 ![CRIPT Scripts terminal](https://user-images.githubusercontent.com/26590757/231303460-20fd79b9-2425-4b2d-a92f-5a414b58aa1d.png)
 
+> ### Resources
+> * [**short** terminal video tutorial](https://www.youtube.com/watch?v=CV-ven_rxhw)
+> * [**long** terminal video tutorial](https://www.youtube.com/watch?v=uwAqEzhyjtw)
+
+<br />
+
 1. run `gem install Jekyll bundler`
     * this is to installs both [Jekyll](https://jekyllrb.com/) and [Bundler](https://bundler.io/)
     * **Resource:** [Video tutorial on Jekyll](https://youtu.be/F8iOU1ci19Q)
