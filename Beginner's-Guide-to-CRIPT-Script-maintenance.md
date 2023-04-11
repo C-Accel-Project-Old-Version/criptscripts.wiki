@@ -36,14 +36,22 @@ CRIPT Scripts uses a popular ruby package called [Jekyll](https://jekyllrb.com/d
 
 <br />
 
+### How to Install Required Ruby Gems
 1. run `gem install Jekyll bundler`
     * this is to installs both [Jekyll](https://jekyllrb.com/) and [Bundler](https://bundler.io/)
     * **Resource:** [Video tutorial on Jekyll](https://youtu.be/F8iOU1ci19Q)
 > Note: CRIPT Scripts uses [just the docs](https://just-the-docs.github.io/just-the-docs/) Jekyll theme
+
+### How to Start Jekyll Server
 1. to run the Jekyll website locally please run `bundle exec jekyll serve` within the terminal
 1. if you open your browser and paste in `http://127.0.0.1:4000/` in the URL bar at the top, you should see CRIPT Scripts loaded locally on your computer
     * The URL will also be shown within the terminal as well
 > This is great way to preview your changes on your computer before uploading it to the website
+
+### How to Stop Jekyll Server
+To Stop the Jekyll Local Server:
+**Windows:** `ctrl` + `c`
+**Apple & Linux:** `cmd` + `c`
 
 ---
 
