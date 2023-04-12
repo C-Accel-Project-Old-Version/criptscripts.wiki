@@ -72,10 +72,13 @@ has_children: true
 ```
 * `layout` The above code says that the layout of each page will be default
     > Note: I have never needed to change the layout and keeping it as default works fine
-* `title` The title section is the title that will appear on the website
+* `title` The title section is the title that will appear on the browser tab and on the side in the Table of Contents
+
 * `has_children` This says whether there will be pages under this tab or if this is a single page
 
 ### Adding CRIPT Sections
+![CRIPT Scripts title section chrome](https://user-images.githubusercontent.com/26590757/231316044-cbf5a117-35d5-405e-9b72-25623a84822f.png)
+
 > More documentation to come📄
 
 ### Adding CRIPT Pages to Sections
