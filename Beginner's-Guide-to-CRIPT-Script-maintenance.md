@@ -95,6 +95,13 @@ has_children: true
 ### Adding CRIPT Pages to Sections
 > More documentation to come📄
 
+#### Responding with Files vs GitHub link
+It is more preferable to respond with a link when possible. 
+This is because most users would rather just download and look at the files they need instead of going to a GitHub repository, navigating it, 
+and getting to the correct file
+
+> More documentation to come📄
+
 
 ---
 
