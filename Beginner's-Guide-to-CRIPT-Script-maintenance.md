@@ -78,6 +78,8 @@ has_children: true
 
 * `has_children` This says whether there will be pages under this tab or if this is a single page
 
+> Note: It takes some time for the server to update locally and the changes to be reflected
+
 ### Adding CRIPT Sections
 > More documentation to come📄
 
