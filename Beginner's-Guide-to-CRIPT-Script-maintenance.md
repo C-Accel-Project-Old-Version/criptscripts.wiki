@@ -4,15 +4,15 @@
 The following is a quick list of software that needs to be installed on your computer. There will be more details in further sections.
 1. [install git](https://git-scm.com/downloads)
     * [git](https://git-scm.com/) is needed to interact with GitHub.
-    * [video resource on git](https://youtu.be/SWYqp7iY_Tc)
+    * [YouTube video resource on git](https://youtu.be/SWYqp7iY_Tc)
 1. [install GitHub desktop client](https://desktop.github.com/)
     * > This is a simple git client with a user interface that makes working with GitHub and Git easier
         * Other alternatives include [GitKraken](https://www.gitkraken.com/)
 1. [install ruby programming language](https://www.ruby-lang.org/en/downloads/)
     * this will install the ruby programming language, and [ruby gems](https://rubygems.org/), ruby's package manager
     * > CRIPT Scripts is built on Ruby language
-    * [**short** video resource on Ruby](https://youtu.be/UYm0kfnRTJk)
-    * [**long** video resource on Ruby](https://youtu.be/pPy0GQJLZUM)
+    * [**short** YouTube video resource on Ruby](https://youtu.be/UYm0kfnRTJk)
+    * [**long** YouTube video resource on Ruby](https://youtu.be/pPy0GQJLZUM)
 1. Please install [vscode](https://code.visualstudio.com/download) text editor
     * any [IDE](https://www.codecademy.com/article/what-is-an-ide) or [text editor](https://en.wikipedia.org/wiki/List_of_text_editors) of your choice should work, but [vscode](https://code.visualstudio.com/) is recommended
 
@@ -31,8 +31,8 @@ CRIPT Scripts uses a popular ruby package called [Jekyll](https://jekyllrb.com/d
 ![CRIPT Scripts terminal](https://user-images.githubusercontent.com/26590757/231303460-20fd79b9-2425-4b2d-a92f-5a414b58aa1d.png)
 
 > ### Resources
-> * [**short** terminal video tutorial](https://www.youtube.com/watch?v=CV-ven_rxhw)
-> * [**long** terminal video tutorial](https://www.youtube.com/watch?v=uwAqEzhyjtw)
+> * [**short** terminal YouTube video tutorial](https://www.youtube.com/watch?v=CV-ven_rxhw)
+> * [**long** terminal YouTube video tutorial](https://www.youtube.com/watch?v=uwAqEzhyjtw)
 
 <br />
 
@@ -44,7 +44,7 @@ gem install Jekyll bundler
 
 this is to installs both [Jekyll](https://jekyllrb.com/) and [Bundler](https://bundler.io/)
 
-* **Resource:** [Video tutorial on Jekyll](https://youtu.be/F8iOU1ci19Q)
+* **Resource:** [YouTube Video tutorial on Jekyll](https://youtu.be/F8iOU1ci19Q)
 
 > Note: CRIPT Scripts uses [just the docs](https://just-the-docs.github.io/just-the-docs/) Jekyll theme
 
@@ -79,6 +79,8 @@ title: Scripts
 has_children: true
 ---
 ```
+> the above is written in [YAML](https://yaml.org/) that sets the settings for that page. [More on YAML](https://www.redhat.com/en/topics/automation/what-is-yaml).
+
 * `layout` The above code says that the layout of each page will be default
     > Note: I have never needed to change the layout and keeping it as default works fine
 * `title` The title section is the title that will appear on the browser tab and on the side in the Table of Contents
