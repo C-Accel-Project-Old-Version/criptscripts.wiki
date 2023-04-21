@@ -1,7 +1,7 @@
 > Links can be a great way to give users extra context/content within an article and as an added bonus it could rank us higher within search engines.
 Below are some of Google's recommendations on using links on a page.
 
-## Google SEO links recommendation
+## Google SEO Link Recommendation
 
 1. Use descriptive anchor text: Rather than using generic text like `"click here"` use descriptive text that accurately describes the content the link points to. This helps both search engines and users understand what the linked content is about. For example, `"Read more about the new scientific discovery"` would be a better anchor text than `"click here"` or `"link to scientific journal."`
 
