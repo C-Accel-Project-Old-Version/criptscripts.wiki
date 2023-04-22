@@ -1,4 +1,4 @@
-> Links can be a great way to give users extra context/content within an article and as an added bonus it could rank us higher within search engines.
+Links can be a great way to give users extra context/content within an article and as an added bonus it could rank us higher within search engines.
 Below are some of Google's recommendations on using links on a page.
 
 ## Google SEO Link Recommendation
