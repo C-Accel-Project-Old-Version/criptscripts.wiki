@@ -5,3 +5,6 @@
 
 ## Repository
 The CRIPT Scripts website is a [Jekyll](https://jekyllrb.com/docs/) website. Pushing to the `Master` branch triggers automatic build of the markdown files and deployment to [criptscripts.org](https://criptscripts.org/)
+
+### Delete Unused Branches
+Please be sure to delete unused branches or after merging a branch if you are no longer using it
